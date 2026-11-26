@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="THE WARCOK merch — streetwear untuk yang punya gaya sendiri.">
+<title>THE WARCOK merch — Official Store</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;800&display=swap');
+:root{--bg:#111;--panel:#1b1b1b;--paper:#eee9df;--acid:#c8ff45;--muted:#aaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f6f4ee;font-family:'DM Sans',Arial,sans-serif}
+a{color:inherit;text-decoration:none}.topline{background:var(--acid);color:#111;text-align:center;padding:9px 12px;font-size:11px;font-weight:800;letter-spacing:2px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 6vw;border-bottom:1px solid #333;position:sticky;top:0;background:#111e;backdrop-filter:blur(12px);z-index:5}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:1px;line-height:.9}.logo span{color:var(--acid)}nav{display:flex;gap:26px;font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
+.hero{min-height:570px;padding:70px 7vw;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;background:radial-gradient(circle at 80% 45%,#36362d 0,#171717 42%,#111 75%)}
+.kicker{color:var(--acid);font-size:11px;letter-spacing:4px;font-weight:800}.hero h1{font:clamp(65px,10vw,138px)/.83 Anton,sans-serif;margin:22px 0;letter-spacing:-2px}.hero h1 em{color:var(--acid);font-style:normal}.hero p{max-width:420px;color:#c4c1b9;line-height:1.7;font-size:14px}.cta{display:inline-flex;margin-top:22px;background:var(--acid);color:#111;padding:15px 22px;font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;transition:.2s}.cta:hover{transform:translateY(-3px);background:#fff}.hero-art{position:relative;min-height:400px;display:flex;align-items:center;justify-content:center}.hero-art:before{content:'W';font:330px Anton,sans-serif;color:#ffffff08;position:absolute}.hero-art img{position:relative;width:min(100%,390px);max-height:490px;object-fit:contain;filter:drop-shadow(0 24px 28px #0009);transform:rotate(3deg)}
+.ticker{overflow:hidden;white-space:nowrap;background:var(--acid);color:#111;padding:13px 0;font:22px Anton,sans-serif;letter-spacing:2px}.ticker div{word-spacing:20px;text-align:center}
+section{padding:80px 7vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.section-head h2{font:clamp(40px,6vw,72px)/.9 Anton,sans-serif;margin:12px 0 0}.section-head p{color:var(--muted);font-size:12px;max-width:260px;line-height:1.6}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.product{background:var(--panel);border:1px solid #333;overflow:hidden}.product-image{background:#f7f7f5;aspect-ratio:4/4.4;display:flex;align-items:center;justify-content:center;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:contain;transition:transform .5s}.product:hover .product-image img{transform:scale(1.04)}.product-info{padding:20px}.tag{color:var(--acid);font-size:10px;letter-spacing:2px;font-weight:800}.product h3{font:30px Anton,sans-serif;margin:9px 0 4px}.product-info p{color:#aaa;font-size:12px;margin:0 0 17px}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-size:12px;font-weight:800}.order{border:1px solid var(--acid);padding:11px 14px;color:var(--acid);font-size:10px;font-weight:800;letter-spacing:1px}.order:hover{background:var(--acid);color:#111}
+.about{background:var(--paper);color:#111;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{font:clamp(45px,7vw,85px)/.9 Anton,sans-serif;margin:15px 0}.about p{line-height:1.8;font-size:14px;color:#444;max-width:520px}.about-mark{font:clamp(70px,13vw,170px)/.8 Anton,sans-serif;letter-spacing:-5px;text-align:center;transform:rotate(-7deg)}.about-mark span{color:#739b27}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.detail{border-top:1px solid #555;padding:18px 0}.detail b{font:24px Anton,sans-serif;display:block;margin-bottom:7px}.detail p{color:#aaa;font-size:12px;line-height:1.6;margin:0}
+footer{padding:35px 7vw;border-top:1px solid #333;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#aaa;font-size:11px}.footlogo{font:28px Anton,sans-serif;color:#fff}
+@media(max-width:760px){header{padding:18px 5vw}nav{gap:12px;font-size:9px}.hero{grid-template-columns:1fr;padding:55px 7vw 25px;gap:0}.hero-art{min-height:300px}.hero-art img{max-height:350px;width:75%}section{padding:60px 6vw}.products{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.about{grid-template-columns:1fr;gap:25px}.about-mark{font-size:100px}.details{grid-template-columns:1fr}footer{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="topline">INDEPENDENT STREETWEAR • MADE TO STAND OUT • THE WARCOK MERCH</div>
+<header><a class="logo" href="#">THE <span>WARCOK</span><br>MERCH.</a><nav><a href="#home">Home</a><a href="#catalog">Catalog</a><a href="#story">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="home">
+ <div><div class="kicker">EST. FOR THE BOLD — VOL. 01</div><h1>WEAR<br>YOUR<br><em>ATTITUDE.</em></h1><p>Streetwear dengan karakter yang nggak perlu banyak bicara. Kenalin koleksi perdana THE WARCOK merch.</p><a class="cta" href="#catalog">Explore collection ↘</a></div>
+ <div class="hero-art"><img src="assets/harap-maklumi-front.png" alt="THE WARCOK Harap Maklumi black T-shirt"></div>
+</section>
+<div class="ticker"><div>THE WARCOK ✳ NO RULES JUST STYLE ✳ THE WARCOK ✳ NO RULES JUST STYLE ✳</div></div>
+<section id="catalog">
+ <div class="section-head"><div><div class="kicker">DROP 001 / THE FIRST COLLECTION</div><h2>SHOP THE DROP.</h2></div><p>Temukan item favoritmu. Pilih produk, lalu pesan langsung lewat WhatsApp.</p></div>
+ <div class="products">
+  <article class="product"><div class="product-image"><img src="assets/harap-maklumi-front.png" alt="Kaos Harap Maklumi Edition tampak depan"></div><div class="product-info"><div class="tag">GRAPHIC TEE / 001</div><h3>HARAP MAKLUMI</h3><p>Black tee • Graphic front print • Unisex</p><div class="product-bottom"><span class="price">HARGA: TANYA ADMIN</span><a class="order" href="#" onclick="order('Harap Maklumi Edition');return false">ORDER VIA WA ↗</a></div></div></article>
+  <article class="product"><div class="product-image"><img src="assets/minimal-back-logo.png" alt="Kaos THE WARCOK tampak belakang dengan logo kecil"></div><div class="product-info"><div class="tag">BASIC TEE / 002</div><h3>BACK LOGO TEE</h3><p>Black tee • Minimal back logo • Unisex</p><div class="product-bottom"><span class="price">HARGA: TANYA ADMIN</span><a class="order" href="#" onclick="order('Back Logo Tee');return false">ORDER VIA WA ↗</a></div></div></article>
+ </div>
+</section>
+<section class="about" id="story"><div><div class="kicker">OUR POINT OF VIEW</div><h2>NOT JUST<br>A T-SHIRT.</h2><p>THE WARCOK merch adalah ruang buat ekspresi, karakter, dan gaya jalanan. Mulai dari graphic tee sampai basic piece — setiap drop punya ceritanya sendiri.</p></div><div class="about-mark">THE<br><span>WARCOK</span><br>MERCH.</div></section>
+<section><div class="section-head"><div><div class="kicker">WHY WARCOK</div><h2>THE DETAILS.</h2></div></div><div class="details"><div class="detail"><b>01 / DESIGN</b><p>Desain graphic yang punya karakter dan identitas sendiri.</p></div><div class="detail"><b>02 / EVERYDAY</b><p>Gampang dipadukan untuk gaya harian dan streetwear look.</p></div><div class="detail"><b>03 / DIRECT ORDER</b><p>Pesan langsung ke admin melalui WhatsApp, simpel dan praktis.</p></div></div></section>
+</main>
+<footer id="contact"><div class="footlogo">THE WARCOK MERCH.</div><div>STREETWEAR FOR YOUR OWN RULES.</div><a class="order" href="#" onclick="order('Halo, saya mau tanya THE WARCOK merch');return false">CONTACT VIA WHATSAPP ↗</a><div>© 2026 THE WARCOK</div></footer>
+<script>
+// GANTI nomor di bawah dengan nomor WhatsApp admin, format internasional tanpa + atau spasi.
+// Contoh Indonesia: 6281234567890
+const WHATSAPP_NUMBER = "628xxxxxxxxxx";
+const PRODUCTS_CSV_URL = "TEMPEL_LINK_CSV_GOOGLE_SHEETS_DI_SINI";
+function order(product){
+  if(WHATSAPP_NUMBER === "628xxxxxxxxxx"){
+    alert("Nomor WhatsApp admin belum dipasang. Buka file index.html lalu isi WHATSAPP_NUMBER di bagian paling bawah.");
+    return;
+  }
+  const msg = `Halo THE WARCOK merch! Saya mau pesan / tanya produk: ${product}. Bisa info harga dan ukuran yang tersedia?`;
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+}
+
+// Katalog akan membaca daftar produk dari Google Sheets yang dipublish sebagai CSV.
+function parseCSV(text){
+  const rows=[]; let row=[], cell='', quoted=false;
+  for(let i=0;i<text.length;i++){const c=text[i],n=text[i+1];
+    if(c==='"'&&quoted&&n==='"'){cell+='"';i++;}
+    else if(c==='"'){quoted=!quoted;}
+    else if(c===','&&!quoted){row.push(cell);cell='';}
+    else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&n==='\n')i++;row.push(cell);if(row.some(v=>v.trim()))rows.push(row);row=[];cell='';}
+    else cell+=c;
+  }
+  row.push(cell);if(row.some(v=>v.trim()))rows.push(row);
+  if(!rows.length)return[];const headers=rows.shift().map(v=>v.trim().toLowerCase());
+  return rows.map(r=>Object.fromEntries(headers.map((h,i)=>[h,(r[i]||'').trim()])));
+}
+function esc(v){return String(v||'').replace(/[&<>\"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));}
+function renderSheetProducts(products){
+  const grid=document.querySelector('.products');
+  const visible=products.filter(p=>!['false','0','no','tidak'].includes((p.active||'true').toLowerCase()));
+  if(!visible.length){grid.innerHTML='<p>Belum ada produk aktif. Tambahkan produk di Google Sheets.</p>';return;}
+  grid.innerHTML=visible.map((p,i)=>`<article class="product"><div class="product-image"><img src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.style.opacity='.15'"></div><div class="product-info"><div class="tag">THE WARCOK / DROP ${String(i+1).padStart(3,'0')}</div><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p><div class="product-bottom"><span class="price">${p.price?'Rp '+Number(String(p.price).replace(/[^0-9]/g,'')).toLocaleString('id-ID'):'TANYA HARGA'}<br><small>SIZE: ${esc(p.sizes||'Hubungi admin')}</small></span><a class="order" href="#" onclick="order('${esc(p.name).replace(/'/g,'&#39;')}');return false">ORDER VIA WA ↗</a></div></div></article>`).join('');
+}
+if(PRODUCTS_CSV_URL.startsWith('https://')){
+  fetch(PRODUCTS_CSV_URL).then(r=>r.text()).then(t=>{const items=parseCSV(t);if(items.length)renderSheetProducts(items);}).catch(()=>console.warn('Google Sheets belum dapat dimuat.'));
+}
+</script>
+</body></html>
